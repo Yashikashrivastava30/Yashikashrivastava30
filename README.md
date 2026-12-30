@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/animated-hero.svg" width="100%" alt="Yashika Srivastava"/>
+<img src="assets/animated-hero.svg" width="100%" alt="Yashika Shrivastava"/>
 
 <br><br>
 
@@ -9,7 +9,14 @@
 <a href="#selected-work"><b>Projects</b></a> &nbsp; • &nbsp;
 <a href="#toolkit"><b>Tech Stack</b></a> &nbsp; • &nbsp;
 <a href="#github-activity"><b>Activity</b></a> &nbsp; • &nbsp;
-<a href="#connect"><b>Connect</b></a>
+<a href="#connect"><b>Connect</b></a> &nbsp; • &nbsp;
+<a href="https://yashikashrivastava30.github.io/"><b>Portfolio ↗</b></a>
+
+<br><br>
+
+<a href="https://yashikashrivastava30.github.io/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_UNIVERSE-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Explore My Universe"/>
+</a>
 
 </div>
 
@@ -17,7 +24,7 @@
 
 ## About
 
-I'm **Yashika Srivastava**, a Computer Science and Engineering undergraduate at **VIT Bhopal University — Class of 2028**.
+I'm **Yashika Shrivastava**, a Computer Science and Engineering undergraduate at **VIT Bhopal University — Class of 2028**.
 
 I enjoy transforming ideas into functional digital experiences, combining thoughtful design, software engineering and emerging technologies.
 
@@ -108,13 +115,23 @@ Industrial Safety Intelligence Prototype
 </td>
 <td width="50%" align="center">
 
-<a href="https://github.com/Yashikashrivastava30/YskPortfolio">
+<a href="https://yashikashrivastava30.github.io/">
 <img src="assets/project-portfolio.svg" width="100%" alt="Personal Portfolio"/>
 </a>
 
-<h3><a href="https://github.com/Yashikashrivastava30/YskPortfolio">Personal Portfolio ↗</a></h3>
+<h3><a href="https://yashikashrivastava30.github.io/">Beyond the Universe ↗</a></h3>
 
-Developer Portfolio
+Interactive Galaxy Developer Portfolio
+
+<br><br>
+
+<a href="https://yashikashrivastava30.github.io/">
+<img src="https://img.shields.io/badge/LIVE_WEBSITE-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Live Website"/>
+</a>
+
+<a href="https://github.com/Yashikashrivastava30/yashikashrivastava30.github.io">
+<img src="https://img.shields.io/badge/SOURCE_CODE-171c35?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+</a>
 
 </td>
 </tr>
@@ -183,6 +200,17 @@ An explainable industrial safety prototype exploring compound hazard detection a
 
 </details>
 
+<details>
+<summary><b>Beyond the Universe — Interactive Developer Portfolio</b></summary>
+
+<br>
+
+An immersive galaxy-themed portfolio featuring hyperspace animations, an interactive project explorer, technical skills, certifications and achievements.
+
+[Explore Live Website ↗](https://yashikashrivastava30.github.io/) • [View Source Code ↗](https://github.com/Yashikashrivastava30/yashikashrivastava30.github.io)
+
+</details>
+
 ---
 
 ## Toolkit
@@ -246,11 +274,25 @@ Open to exciting opportunities, software engineering internships and meaningful 
 <br><br>
 
 <a href="https://github.com/Yashikashrivastava30">
-<img src="https://img.shields.io/badge/GitHub-171c35?style=for-the-badge&logo=github&logoColor=c0b5ff"/>
+<img src="https://img.shields.io/badge/GitHub-171c35?style=for-the-badge&logo=github&logoColor=c0b5ff" alt="GitHub"/>
 </a>
 
-<a href="https://github.com/Yashikashrivastava30/YskPortfolio">
-<img src="https://yashikashrivastava30.github.io/"/>
+<a href="https://www.linkedin.com/in/yashika-shrivastava-230300304/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="https://leetcode.com/u/yashikasrivastava_/">
+<img src="https://img.shields.io/badge/LeetCode-171c35?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/>
+</a>
+
+<a href="https://yashikashrivastava30.github.io/">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="Portfolio"/>
+</a>
+
+<br><br>
+
+<a href="https://yashikashrivastava30.github.io/">
+<img src="https://img.shields.io/badge/ENTER_MY_UNIVERSE-34316A?style=for-the-badge&logo=rocket&logoColor=c0b5ff" alt="Enter My Universe"/>
 </a>
 
 <br><br>
