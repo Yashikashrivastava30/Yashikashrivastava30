@@ -1,241 +1,89 @@
-
-<!-- ==================== HEADER ==================== -->
-
+<!-- Floating Developer Universe | Original graphics, stored in assets/ -->
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b15,50:312e81,100:7c3aed&height=230&section=header&text=Yashika%20Srivastava&fontSize=43&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Design%20%E2%80%A2%20Develop%20%E2%80%A2%20Innovate&descAlignY=60&descSize=17"/>
-
-<a href="https://github.com/Yashikashrivastava30">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=A5B4FC&center=true&vCenter=true&width=650&lines=Software+Engineer+in+the+Making;Building+Intelligent+Applications;Exploring+Full+Stack+Development;Turning+Ideas+into+Reality;Always+Learning.+Always+Building." alt="Typing SVG"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/VIT-Class%20of%202028-312e81?style=flat-square"/>
-<img src="https://img.shields.io/badge/Open%20to-Internships-059669?style=flat-square"/>
-<img src="https://komarev.com/ghpvc/?username=Yashikashrivastava30&color=7c3aed&style=flat-square&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-<a href="#01--behind-the-code">About</a> •
-<a href="#02--technical-arsenal">Tech Stack</a> •
-<a href="#03--engineering-lab">Projects</a> •
-<a href="#04--developer-analytics">Analytics</a> •
-<a href="#05--lets-connect">Connect</a>
-
+  <img src="assets/animated-hero.svg" width="100%" alt="Yashika Srivastava — B.Tech CSE at VIT Bhopal, Class of 2028. Software engineering, creative development, open to internships." />
+  <br><br>
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#selected-work">Selected work</a> &nbsp;·&nbsp;
+  <a href="#toolkit">Toolkit</a> &nbsp;·&nbsp;
+  <a href="#github-activity">GitHub activity</a> &nbsp;·&nbsp;
+  <a href="#connect">Connect</a>
 </div>
-
----
-
-## 01 — Behind the Code
-
-> Engineering solutions that are thoughtful, functional, and built to make a difference.
-
-I'm a Computer Science undergraduate at VIT, exploring the intersection of software engineering, full-stack development, and intelligent systems.
-
-I enjoy transforming ideas into practical applications — from voice-driven assistants and computer vision to digital platforms and AI-powered solutions.
-
-```yaml
-developer:
-  name: Yashika Srivastava
-  education: Computer Science Engineering
-  university: VIT
-  graduation: 2028
-
-  interests:
-    - Software Engineering
-    - Full Stack Development
-    - Applied Artificial Intelligence
-    - Cloud Computing
-    - Problem Solving
-
-  currently_exploring:
-    - Data Structures and Algorithms
-    - Scalable System Design
-    - Intelligent Applications
-
-  status: Open to internships and collaborations
-```
-
+About
+I’m Yashika, a Computer Science and Engineering undergraduate at VIT Bhopal University (2028). I enjoy building software that connects thoughtful design with practical engineering — from full-stack applications to computer vision and conversational interfaces.
+Currently strengthening my foundations in data structures, algorithms, software architecture and cloud computing. Open to software engineering internships and collaborative projects.
 <details>
-<summary><b>More about my engineering journey</b></summary>
-
-<br/>
-
-- I believe in learning by building real-world projects.
-- I enjoy exploring new technologies and understanding how systems work.
-- I am strengthening my foundations in algorithms, databases, operating systems, and software architecture.
-- My goal is to build reliable, scalable, and meaningful software.
-
+<summary><b>More about my journey</b></summary>
+Experimenting with interactive interfaces, backend services and applied AI.
+Contributed to a government-registered design, combining concept development and technical work.
+Event management lead in my university's Fine Arts Club.
+Exploring how to make software more reliable, intuitive and useful.
 </details>
-
----
-
-## 02 — Technical Arsenal
-
+Selected work
 <div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css&theme=dark"/>
-
-### Frameworks & Development
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,opencv&theme=dark"/>
-
-### Databases & Cloud
-
-<img src="https://skillicons.dev/icons?i=mysql,aws&theme=dark"/>
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,matlab&theme=dark"/>
-
+  <a href="https://github.com/Yashikashrivastava30/AU-SANKALP"><img width="49%" src="assets/project-sankalp.svg" alt="AU-SANKALP — collaborative multilingual banking assistant, Python, React, RAG" /></a>
+  <a href="https://github.com/Yashikashrivastava30/VENYORA-"><img width="49%" src="assets/project-venyora.svg" alt="VENYORA — full-stack fashion e-commerce, JavaScript, Node.js, MongoDB" /></a>
+  <a href="https://github.com/Yashikashrivastava30/Virtual-Try-On-Model"><img width="49%" src="assets/project-tryon.svg" alt="Virtual Try-On — Python, OpenCV, MediaPipe pose estimation" /></a>
+  <a href="https://github.com/Yashikashrivastava30/VIRA-Voice-Interactive-Response-Assistant-"><img width="49%" src="assets/project-vira.svg" alt="VIRA — C++ and Python voice assistant" /></a>
+  <a href="https://github.com/Yashikashrivastava30/zero-chain-ai"><img width="49%" src="assets/project-zerochain.svg" alt="ZERO-CHAIN AI — industrial safety prototype, Python and Streamlit" /></a>
+  <a href="https://github.com/Yashikashrivastava30/YskPortfolio"><img width="49%" src="assets/project-portfolio.svg" alt="YskPortfolio — personal developer portfolio" /></a>
 </div>
-
----
-
-## 03 — Engineering Lab
-
-> A collection of ideas transformed into working applications.
-
-### AU-SANKALP
-
-**Multilingual AI Banking Assistant**
-
-A collaborative banking assistant designed to enable natural multilingual interactions, voice-based assistance, customer authentication, and intelligent information retrieval.
-
-`Applied AI` `RAG` `Voice Technology` `Full Stack`
-
-<a href="https://github.com/Yashikashrivastava30/AU-SANKALP">
-<img src="https://img.shields.io/badge/Explore%20Project-6366f1?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
 <details>
-<summary>Explore project highlights</summary>
-
-<br/>
-
-- Multilingual conversational assistance
-- Voice and text-based interactions
-- Knowledge-based information retrieval
-- Authentication and confirmation workflows
-- Collaborative software development
-
+<summary><b>AU-SANKALP</b> — Architecture and collaboration</summary>
+A joint hackathon project with Pratik. A multilingual voice and chat assistant for a mock banking environment, combining conversation context, knowledge retrieval, authentication and confirmation before simulated banking actions.
+Explore repository · Original collaborative repository
 </details>
-
-<br/>
-
-### Virtual Try-On
-
-**Computer Vision Meets Fashion**
-
-An experimental virtual clothing try-on application exploring pose tracking and real-time garment alignment.
-
-`Python` `Computer Vision` `Pose Estimation`
-
-<br/>
-
-### VENYORA
-
-**Digital Fashion Experience**
-
-A fashion-focused e-commerce project exploring digital shopping experiences and full-stack application development.
-
-`Web Development` `E-Commerce`
-
-<br/>
-
-### KaamSetGo
-
-**Intelligent Career Assistance**
-
-A project exploring technology-driven solutions for career assistance and employment discovery.
-
-`Applied AI` `Web Development`
-
-<br/>
-
-### VIRA
-
-**Voice Interactive Response Assistant**
-
-A voice-controlled assistant integrating Python speech recognition with C++ to perform interactive tasks.
-
-`C++` `Python` `Speech Recognition`
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/Yashikashrivastava30?tab=repositories">
-<img src="https://img.shields.io/badge/View%20All%20Repositories-18181b?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+<details>
+<summary><b>VENYORA</b> — Full-stack engineering</summary>
+Fashion storefront backed by a REST API, using Node.js, Express and MongoDB. Features include a product catalog, JWT-based authentication, responsive pages and persistent carts for signed-in users.
+Explore repository
+</details>
+<details>
+<summary><b>Virtual Try-On</b> — Computer vision</summary>
+A real-time webcam prototype using MediaPipe pose landmarks to track shoulders and hips and place a transparent clothing overlay with OpenCV.
+Explore repository
+</details>
+<details>
+<summary><b>VIRA</b> — Voice interfaces</summary>
+A C++ and Python voice assistant that combines speech input and spoken responses with interactive tasks such as opening websites and handling media commands.
+Explore repository
+</details>
+<details>
+<summary><b>ZERO-CHAIN AI</b> — Applied intelligence</summary>
+An explainable Streamlit prototype that uses synthetic industrial data to detect compound hazards, explore potential accident chains and rank preventive interventions. A demonstration, not a certified industrial safety system.
+Explore repository
+</details>
+<div align="right">
+  <a href="https://github.com/Yashikashrivastava30?tab=repositories">All repositories ↗</a>
 </div>
-
----
-
-## 04 — Developer Analytics
-
+Toolkit
+Area	Tools & technologies
+Programming	C++, Python, JavaScript, Java
+Web development	HTML, CSS, React, Node.js, Express, FastAPI
+Data	MySQL, MongoDB
+Applied computing	OpenCV, MediaPipe, Streamlit, MATLAB
+Platforms	Git, GitHub, AWS (learning), OutSystems
+GitHub activity
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Yashikashrivastava30&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a5b4fc&icon_color=818cf8&text_color=c9d1d9&rank_icon=github"/>
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Yashikashrivastava30&hide_border=true&background=0d1117&ring=818cf8&fire=a5b4fc&currStreakLabel=a5b4fc&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff"/>
-
-<br/><br/>
-
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashikashrivastava30&layout=compact&hide_border=true&bg_color=0d1117&title_color=a5b4fc&text_color=c9d1d9"/>
-
-<br/><br/>
-
-### Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yashikashrivastava30&bg_color=0d1117&color=a5b4fc&line=818cf8&point=ffffff&area=true&area_color=312e81&hide_border=true"/>
-
-</div>
-
----
-
-## Currently Building My Future
-
-<div align="center">
-
-| Focus Area | Direction |
-| :--- | :--- |
-| Problem Solving | Data Structures & Algorithms |
-| Engineering | Scalable Software Development |
-| Development | Full Stack Applications |
-| Intelligence | Applied AI & Automation |
-| Infrastructure | Cloud Computing |
-
-</div>
-
----
-
-## 05 — Let's Connect
-
-<div align="center">
-
-I'm always open to meaningful conversations, exciting collaborations, and opportunities to build something impactful.
-
-<br/>
-
+  <a href="https://github.com/Yashikashrivastava30">
+    <img src="https://github-readme-stats.vercel.app/api?username=Yashikashrivastava30&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0b1022&amp;title_color=c0b5ff&amp;icon_color=9de3ff&amp;text_color=d5dcf5&amp;rank_icon=github" width="49%" alt="GitHub statistics" />
+  </a>
+  <a href="https://github.com/Yashikashrivastava30?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yashikashrivastava30&amp;layout=compact&amp;hide_border=true&amp;bg_color=0b1022&amp;title_color=c0b5ff&amp;text_color=d5dcf5" width="45%" alt="Most used repository languages" />
+  </a>
 <a href="https://github.com/Yashikashrivastava30">
-<img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<!-- Add your LinkedIn and portfolio links here -->
-
-<br/><br/>
-
-**Curiosity drives learning. Consistency drives growth.**
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=500&lines=Learn.+Build.+Improve.+Repeat.;Thanks+for+stopping+by!" />
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080b15,50:312e81,100:7c3aed&height=120&section=footer"/>
-
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yashikashrivastava30&amp;bg_color=0b1022&amp;color=c0b5ff&amp;line=9085fa&amp;point=9de3ff&amp;area=true&amp;area_color=34316a&amp;hide_border=true" width="100%" alt="Recent GitHub contribution activity" />
+  </a>
+</div>
+<!-- OPTIONAL CONTRIBUTION SNAKE: Run the included workflow first, then uncomment.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Yashikashrivastava30/Yashikashrivastava30/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contributions" />
+</div>
+Connect
+I'm interested in software engineering internships, creative technical projects and meaningful collaborations.
+<div align="center">
+  <a href="https://github.com/Yashikashrivastava30"><b>GitHub</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Yashikashrivastava30/YskPortfolio"><b>Portfolio repository</b></a>
+  <!-- Add your public LinkedIn URL here when ready. -->
+  <br><br>
+  <img src="assets/animated-footer.svg" width="100%" alt="Always curious. Always building. Thanks for exploring my universe." />
 </div>
