@@ -250,7 +250,7 @@ Open to exciting opportunities, software engineering internships and meaningful 
 </a>
 
 <a href="https://github.com/Yashikashrivastava30/YskPortfolio">
-<img src="https://img.shields.io/badge/Portfolio-312e81?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://yashikashrivastava30.github.io/"/>
 </a>
 
 <br><br>
